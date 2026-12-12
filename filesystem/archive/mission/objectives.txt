@@ -1,0 +1,5 @@
+PRIMARY OBJECTIVE: Complete scheduled transit.
+SECONDARY OBJECTIVE: Collect gravitational anomaly data.
+ADDITIONAL OBJECTIVES:
+Access restricted by Mission Control.
+Crew clearance insufficient.

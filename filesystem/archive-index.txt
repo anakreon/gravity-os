@@ -1,0 +1,5 @@
+ARCHIVE INDEX
+-------------
+Data location: Block 05
+Authentication key: 4812
+Integrity: OK

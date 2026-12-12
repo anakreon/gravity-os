@@ -1,0 +1,6 @@
+RECOVERY METADATA
+-----------------
+Block 02 recovery key: A71F
+Block 04 recovery key: NOT AVAILABLE
+
+Backup of block 04 recovery key located in system logs.

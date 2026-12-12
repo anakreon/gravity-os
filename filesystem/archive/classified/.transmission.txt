@@ -1,0 +1,10 @@
+INCOMING TRANSMISSION
+SOURCE: UNKNOWN
+Collision event confirmed.
+Experimental conditions satisfied.
+Expected survivors: 0
+Actual survivors: 1
+
+Continue observation.
+
+Do not initiate rescue.

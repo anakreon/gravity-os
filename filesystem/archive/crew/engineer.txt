@@ -1,0 +1,4 @@
+I've been comparing the raw sensor readings with the navigation reports.
+They don't match.
+Someone, or something, has been modifying the reports before they reach the bridge.
+I've stored the original readings in the classified archive. If anything happens, at least there will be a record.

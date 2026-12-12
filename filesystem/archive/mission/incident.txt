@@ -1,0 +1,7 @@
+AUTOMATED INCIDENT REPORT
+Event: Collision with unidentified celestial object.
+Navigation warnings issued: 0
+Manual course corrections attempted: 3
+Manual course corrections rejected: 3
+Cause of rejection: Administrative override.
+Report status: Automatically closed.

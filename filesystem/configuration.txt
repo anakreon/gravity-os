@@ -1,0 +1,16 @@
+SYSTEM CONFIGURATION
+--------------------
+GRAVITY OS v0.4.2
+BOOT_SIGNATURE=0x47524156
+KERNEL=gravity-core
+KERNEL_VERSION=4.8.12
+BOOT_DEVICE=/dev/sys0
+BOOT_MODE=RECOVERY
+LAST_BOOT_STATUS=ABNORMAL
+
+Storage blocks: 5
+
+Recovery metadata location: Block 03
+System logs location: Block 02
+Archive index location: Block 04
+Archive data location: Block 05
